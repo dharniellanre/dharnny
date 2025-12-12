@@ -1,0 +1,46 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36" version="29.2.6">
+  <diagram name="Page-1" id="9OdaXhKi0WVBCsEzo-fy">
+    <mxGraphModel dx="1042" dy="718" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="kIqPPIj1LmbxHp13FG-7-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Book store" vertex="1">
+          <mxGeometry height="60" width="120" x="370" y="37" as="geometry" />
+        </mxCell>
+        <mxCell id="kIqPPIj1LmbxHp13FG-7-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Books" vertex="1">
+          <mxGeometry height="60" width="120" x="43" y="163" as="geometry" />
+        </mxCell>
+        <mxCell id="kIqPPIj1LmbxHp13FG-7-3" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;" target="kIqPPIj1LmbxHp13FG-7-4" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="164" y="199" as="sourcePoint" />
+            <mxPoint x="314" y="199" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kIqPPIj1LmbxHp13FG-7-4" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="purchased" vertex="1">
+          <mxGeometry height="80" width="80" x="274" y="159" as="geometry" />
+        </mxCell>
+        <mxCell id="kIqPPIj1LmbxHp13FG-7-5" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="354" y="198" as="sourcePoint" />
+            <mxPoint x="484" y="198" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kIqPPIj1LmbxHp13FG-7-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Customers" vertex="1">
+          <mxGeometry height="60" width="120" x="479" y="169" as="geometry" />
+        </mxCell>
+        <mxCell id="kIqPPIj1LmbxHp13FG-7-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1:M" vertex="1">
+          <mxGeometry height="30" width="60" x="420" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="kIqPPIj1LmbxHp13FG-7-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1:M" vertex="1">
+          <mxGeometry height="30" width="60" x="150" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="kIqPPIj1LmbxHp13FG-7-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="M:N" vertex="1">
+          <mxGeometry height="30" width="60" x="280" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="kIqPPIj1LmbxHp13FG-7-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="LOGICAL RELATIONAL MODEL&lt;div&gt;Books (books_id, title, author, unique ISBN, genre, year)&lt;/div&gt;&lt;div&gt;Customers (customer_id, name, address, phone_no, email)&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;purchase (purchased_id, #books_id, #customer_id, date, amount, quantity)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="151" width="370" x="320" y="329" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

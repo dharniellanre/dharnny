@@ -1,0 +1,99 @@
+CREATE TABLE BOOKS(
+ISBN VARCHAR (15) PRIMARY KEY NOT NULL,
+TITLE VARCHAR (100) NOT NULL,
+AUTHOR VARCHAR (100),
+GENRE VARCHAR (50),
+YEAR_OF_PUBLICATION DATE);
+
+CREATE TABLE CUSTOMERS(
+CUST_ID VARCHAR (10) PRIMARY KEY NOT NULL,
+CUST_NAME VARCHAR (100) NOT NULL,
+EMAIL VARCHAR (100),
+HOME_ADDRESS VARCHAR (100),
+PHONE_NO VARCHAR (11)
+);
+
+CREATE TABLE PURCHASES(
+PURC_ID VARCHAR (10) PRIMARY KEY NOT NULL,
+ISBN VARCHAR (15) FOREIGN KEY REFERENCES BOOKS (ISBN),
+CUST_ID VARCHAR (10) FOREIGN KEY REFERENCES CUSTOMERS (CUST_ID),
+UNIT_PRICE FLOAT,
+QUANTITY INT,
+PURC_DATE DATE );
+
+SELECT * FROM BOOKS;
+SELECT * FROM CUSTOMERS;
+SELECT * FROM PURCHASES;
+
+INSERT INTO BOOKS
+VALUES
+('1233214566545', 'The lady is mine', 'Francine Rivers', 'Christian Romance', '2021'),
+('000123321991', 'Bridge to Haven', 'Francine Rivers', 'Christian Romance', '2019'),
+('9335446553221', 'Harry Potter', 'J.K Rowling', 'Fiction', '1997'),
+('3321111234512', 'How to make friends and influence people', 'Dale Carnegie', 'Self help', '1936'),
+('3321111234523', 'Eat that frog', 'Brian Tracy', 'Self help', '2001');
+
+INSERT INTO CUSTOMERS
+VALUES
+('CUST01', 'Magic Johnson', 'magicjohnson123@gmail.com', 'Ohio', '23312343321'),
+('CUST02', 'O.C Philips', 'ocphilips98@gmail.com', 'Los Angeles', '44453221233'),
+('CUST03', 'Tim Butler', 'timmybutler@gmail.com', 'Brooklyn', '67754556789');
+
+INSERT INTO PURCHASE
+VALUES
+('PURC001', '3321111234523', 'CUST02', 12.00, 2, '2025-05-11'),
+('PURC002', '3321111234523', 'CUST03', 12.00, 1, '2025-05-22'),
+('PURC003', '9335446553221', 'CUST01', 10.50, 1, '2025-05-30'),
+('PURC004', '3321111234523', 'CUST02', 08.00, 3, '2025-05-12');
+
+ALTER TABLE CUSTOMERS
+ADD GENDER VARCHAR(10)
+
+--WE ARE ADDING A NEW COLUMN TO THE CUSTOMER TABLE
+ALTER TABLE CUSTOMER
+ADD GENDER VARCHAR(10)
+
+UPDATE CUSTOMERS
+SET GENDER = 'Male'
+WHERE CUST_ID = 'CUST03';
+
+--we will insert 3 more rows to our customers table
+
+INSERT INTO CUSTOMERS
+VALUES
+('CUST04', 'Kehinde Fola', 'kkkfola316@gmail.com', 'Atlanta', '34555432141', 'Female'),
+('CUST05', 'Philemon Titus', 'phile2titus@yahoo.com', 'Florida', '00002346651', 'Male'),
+('CUST06', 'Sandra Jimmy', 'sandybaby214@gmail.com', 'Dallas', '22334887689', 'Female');
+
+--we will be adding one more column to books table
+
+ALTER TABLE BOOKS
+ADD EDITION VARCHAR(10);
+
+UPDATE BOOKS
+SET EDITION = 'EDITION 1'
+WHERE ISBN = '1233214566545'
+
+UPDATE BOOKS
+SET EDITION = 'EDITION 2'
+WHERE ISBN = '000123321991'
+
+UPDATE BOOKS
+SET EDITION = 'EDITION 3'
+WHERE ISBN = '9335446553221'
+
+UPDATE BOOKS
+SET EDITION = 'EDITION 4'
+WHERE ISBN = '3321111234512'
+
+UPDATE BOOKS
+SET EDITION = 'EDITION 5'
+WHERE ISBN = '3321111234523';
+
+--we will insert 2 more books to the books table
+INSERT INTO BOOKS
+VALUES
+('5678901234567', 'The Purposed Woman', 'Nike Adeyemi', 'Inspiration','2023-03-04', 'Edition 6'),
+('1112375494948', 'The Purposed Driven Life', 'Rick Warren', 'Inspiration', '2020-01-23', 'Edition 7');
+
+
